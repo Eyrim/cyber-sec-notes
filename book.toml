@@ -2,3 +2,7 @@
 title = "Cyber Security Notes"
 authors = ["florence"]
 language = "en"
+
+[output.html]
+mathjax-support = true
+
